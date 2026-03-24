@@ -1,0 +1,6 @@
+playwright
+pandas
+openpyxl
+python-dotenv
+langchain
+langchain-google-genai

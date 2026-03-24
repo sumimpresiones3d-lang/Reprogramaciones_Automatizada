@@ -1,0 +1,38 @@
+# Virtual environments
+.venv
+
+# Browser sessions
+chrome_bot_session
+user_data
+
+# Data files (generated)
+vins_alerta_fecha_pasada.csv
+vins_alerta_fecha_vencida.csv
+vins_alerta_vari.csv
+vins_fallo_verificacion_fecha.csv
+vins_observados.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets & credentials
+secrets/
+.env
+.env.*
+
+# Debug output
+debug_result.json
+debug_output.txt
+
+# Cookies (sensitive)
+matias_cookies.txt
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
